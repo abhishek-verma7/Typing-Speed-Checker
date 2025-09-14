@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Checker</h1>
+
+    <div class="settings">
+      <label>Test Time:</label>
+      <select id="timeSelect">
+        <option value="15">15s</option>
+        <option value="30">30s</option>
+        <option value="60" selected>60s</option>
+        <option value="120">120s</option>
+      </select>
+      <input type="number" id="customTime" placeholder="Custom (sec)">
+      
+      <label>Text Length:</label>
+      <select id="lengthSelect">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+      </select>
+    </div>
+
+    <div class="card glass">
+      <div id="quote"></div>
+      <textarea id="inputArea" placeholder="Start typing here..." disabled></textarea>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="buttons">
+        <button id="startBtn">Start Test</button>
+        <button id="stopBtn" disabled>Stop Test</button>
+        <button id="endBtn" disabled>End Test</button>
+        <button id="themeToggle">🌙</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">⏱ <span id="timer">60</span>s</div>
+      <div class="stat">⚡ WPM: <span id="wpm">0</span></div>
+      <div class="stat">🎯 Accuracy: <span id="accuracy">100</span>%</div>
+      <div class="stat">❌ Mistakes: <span id="mistakes">0</span></div>
+    </div>
+
+    <h2>🏆 Leaderboard</h2>
+    <ul id="leaderboard"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
